@@ -1,1 +1,0 @@
-Here is all of the tech journals for the labs completed in SYS-225!
